@@ -1,0 +1,21 @@
+# Python bytecode (cache files)
+__pycache__/
+*.py[cod]
+
+# Environment variables (Crucial for security!)
+.env
+
+# Database files (SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual environments (Never commit these!)
+venv/
+env/
+.venv/
+
+# IDE/Editor settings
+.vscode/
+.idea/
+.DS_Store
